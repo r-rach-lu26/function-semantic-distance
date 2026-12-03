@@ -1,0 +1,98 @@
+Prompts used for the nine product images
+==============================================
+
+Date: 3 December 2026 (Asia/Hong_Kong)
+Tool: Grok Bot’s built-in image-generation tool.
+Aspect ratio for every image: 1:1
+Output of each successful call: a 1024 × 1024 JPEG, then converted to PNG at the
+same pixel dimensions for the official files listed below.
+
+The tool does not have an underlying model.
+
+Shared style sentence (appended to every prompt)
+------------------------------------------------
+Photorealistic studio product photograph, three-quarter view, product centred, seamless light grey-white background, soft even studio lighting with a faint contact shadow, no people, no hands, no logos, no brand marks, no text, no typography, no watermark, no caption.
+
+
+1. reference_hair_dryer.png
+Status: first generation accepted and frozen. Not regenerated afterwards.
+Aspect ratio: 1:1
+Reference image: none
+Prompt actually used:
+A typical unbranded consumer handheld hair dryer, conventional pistol-grip handle, cylindrical barrel, concentrator nozzle at the front, rear air intake grille, power cord, matte white body with a dark grey nozzle and switch. Isolated product, complete and in focus. Photorealistic studio product photograph, three-quarter view, product centred, seamless light grey-white background, soft even studio lighting with a faint contact shadow, no people, no hands, no logos, no brand marks, no text, no typography, no watermark, no caption.
+
+2. candidate_salon_hood_dryer.png
+Status: first generation accepted. Official prompt used unchanged.
+Aspect ratio: 1:1
+Reference image: none
+Prompt actually used:
+A professional salon hood hair dryer on a standing or rolling base, large dome-shaped hood, adjustable-height stand, control panel on the column, empty hood with no person underneath, unbranded, ivory or pale grey plastic hood and a metal stand. Isolated product. Photorealistic studio product photograph, three-quarter view, product centred, seamless light grey-white background, soft even studio lighting with a faint contact shadow, no people, no hands, no logos, no brand marks, no text, no typography, no watermark, no caption.
+
+3. candidate_hair_dryer_holder.png
+Status: first generation accepted. Official prompt used unchanged.
+Aspect ratio: 1:1
+Reference image: none
+Prompt actually used:
+An unbranded wall-mounted bathroom hair-dryer holder, a simple fixture with a clearly recognisable cradle or ring for a dryer handle and nozzle, pale metal or white plastic, shown as a product shot on a short section of plain wall or as a standalone fixture. The holder is empty. The holder is the subject, not a hair dryer. Photorealistic studio product photograph, three-quarter view, product centred, seamless light grey-white background, soft even studio lighting with a faint contact shadow, no people, no hands, no logos, no brand marks, no text, no typography, no watermark, no caption.
+
+4. candidate_lab_incubator.png
+Status: first generation accepted. Official prompt used unchanged.
+Aspect ratio: 1:1
+Reference image: none
+Prompt actually used:
+A laboratory microbiological incubator, rectangular cabinet, glass front door, white or stainless-steel body, digital temperature control panel, unbranded, empty shelves faintly visible through the glass. Isolated product. Photorealistic studio product photograph, three-quarter view, product centred, seamless light grey-white background, soft even studio lighting with a faint contact shadow, no people, no hands, no logos, no brand marks, no text, no typography, no watermark, no caption.
+
+5. candidate_hot_air_balloon_burner.png
+Status: first generation accepted. Official prompt used unchanged.
+Aspect ratio: 1:1
+Reference image: none
+Prompt actually used:
+A hot-air balloon burner assembly as a product: metal frame with one or two propane burner cans pointing upward, fuel hoses and cylinders, the kind mounted above a balloon basket, unbranded, studio shot with the burner as the main subject, not a distant balloon in the sky. A modest controlled flame is acceptable if the hardware remains clearly visible. Photorealistic studio product photograph, three-quarter view, product centred, seamless light grey-white background, soft even studio lighting with a faint contact shadow, no people, no hands, no logos, no brand marks, no text, no typography, no watermark, no caption.
+
+6. concept_HaloDry.png
+Status: first generation rejected; second generation accepted (tightened prompt).
+Aspect ratio: 1:1
+Reference image: the frozen file reference_hair_dryer.png, supplied as a visual reference.
+The prompt also included the required sentence: The handheld dryer should match the attached reference hair dryer.
+
+Attempt 1 (rejected; official prompt only, no tightening).
+Reason rejected: the telescoping stand was cropped through the pole, so the product was not fully in frame; the dryer also sat in the hood opening rather than showing the nozzle clearly clicked into a docking port.
+
+Attempt 2 (accepted). Tightening added at the end, only to address the quality-bar failures:
+“The complete product, including the full telescoping stand and its base, is fully in frame and not cropped. The dryer nozzle is clicked into a docking port on the hood so the dryer is clearly attached at that port.”
+Prompt actually used:
+A compact unbranded handheld hair dryer docked into a lightweight collapsible soft hood: a soft foldable dome with flexible ribs and a mesh lining, the dryer nozzle clicked into a port on the hood, a ring of small vents around the inner edge of the hood, which is open enough to show the interior vents. A slim telescoping floor stand may hold the dryer handle. Home salon system, no person wearing or standing under the hood. Photorealistic studio product photograph, three-quarter view, product centred, seamless light grey-white background, soft even studio lighting with a faint contact shadow, no people, no hands, no logos, no brand marks, no text, no typography, no watermark, no caption. The handheld dryer should match the attached reference hair dryer. The complete product, including the full telescoping stand and its base, is fully in frame and not cropped. The dryer nozzle is clicked into a docking port on the hood so the dryer is clearly attached at that port.
+
+7. concept_DockDry.png
+Status: first generation rejected; second generation accepted (tightened prompt).
+Aspect ratio: 1:1
+Reference image: the frozen file reference_hair_dryer.png, supplied as a visual reference.
+The prompt also included the required sentence: The handheld dryer should match the attached reference hair dryer.
+
+Attempt 1 (rejected; official prompt only, no tightening).
+Reason rejected: the wall dock looked like a static cradle or hook, without a clearly visible articulated or powered swivel joint.
+
+Attempt 2 (accepted). Tightening added at the end, only to address the quality-bar / brief failure:
+“The wall dock has a clearly visible articulated powered swivel joint between the wall plate and the dryer, so the mount can tilt and rotate; it is not a static hook or fixed cradle.”
+Prompt actually used:
+A hands-free hair dryer system: an unbranded handheld hair dryer snapped magnetically onto a slim wall-mounted dock with a powered swivel joint that can tilt and rotate. The dock is a working articulated mount, not a static hook. The dryer is locked in an aimed position. Clean product aesthetic; a short section of plain wall is acceptable. Photorealistic studio product photograph, three-quarter view, product centred, seamless light grey-white background, soft even studio lighting with a faint contact shadow, no people, no hands, no logos, no brand marks, no text, no typography, no watermark, no caption. The handheld dryer should match the attached reference hair dryer. The wall dock has a clearly visible articulated powered swivel joint between the wall plate and the dryer, so the mount can tilt and rotate; it is not a static hook or fixed cradle.
+
+8. concept_Setpoint.png
+Status: first generation rejected; second generation accepted (tightened prompt).
+Aspect ratio: 1:1
+Reference image: none (different design language from the reference dryer).
+
+Attempt 1 (rejected; official prompt only, no tightening).
+Reason rejected: the small handle display contained visible typography (letters or numerals), which fails the quality bar of no text, letters, numerals or typography in the image.
+
+Attempt 2 (accepted). Tightening added at the end, only to address the typography failure:
+“The small display on the handle is blank or shows only a soft glow, with no letters, numerals, words, icons that look like text, or typography visible anywhere in the image.”
+Prompt actually used:
+An unbranded handheld hair dryer with a clinical design language: matte white and brushed aluminium, a small glass window on the barrel revealing a faintly glowing heating element, a small display on the handle, a soft green ring of light around the barrel, and a honeycomb flow-straightener visible in the nozzle. Precise and instrument-like, still clearly a handheld hair dryer. Photorealistic studio product photograph, three-quarter view, product centred, seamless light grey-white background, soft even studio lighting with a faint contact shadow, no people, no hands, no logos, no brand marks, no text, no typography, no watermark, no caption. The small display on the handle is blank or shows only a soft glow, with no letters, numerals, words, icons that look like text, or typography visible anywhere in the image.
+
+9. concept_Heat_Halo.png
+Status: first generation accepted. Official prompt used unchanged.
+Aspect ratio: 1:1
+Reference image: none (different form from the reference dryer).
+Prompt actually used:
+A photorealistic product visualisation of an outdoor warming canopy: a stool-sized cylindrical base unit with a heater, fan and diffuser ring, and a large lens-shaped (lenticular) fabric canopy floating overhead, light outer skin, reflective silver underside, held by three or four thin guy lines anchored to the ground. No poles or frame holding the canopy. Clean almost-studio setting with a plain light ground and enough space to show the hovering canopy. Not a hot-air balloon, not a hair dryer, not a patio umbrella on a pole. Photorealistic studio product photograph, three-quarter view, product centred, seamless light grey-white background, soft even studio lighting with a faint contact shadow, no people, no hands, no logos, no brand marks, no text, no typography, no watermark, no caption.

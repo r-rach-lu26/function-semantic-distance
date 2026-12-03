@@ -1,0 +1,65 @@
+Author's note (not part of the transcript)
+
+This file is a text extract of the function-query chat (List A). The two inventory chats were exported here without editing the wording. The chat was run on Poe with Claude Opus 5.5 on 29 November 2026.
+
+---
+
+List existing products that share the function of heating and moving air.
+9:50 PM
+Message from Claude-Opus-5.5
+
+Claude-Opus-5.5
+Thinking
+This is a straightforward knowledge question, so I'm brainstorming examples of devices that both heat and circulate air: hair dryers, fan heaters, heat guns, convection ovens, air fryers, forced-air furnaces, heat pumps, car heaters, and bladeless fan heaters like Dyson's Hot+Cool.
+I keep expanding the list into more specialized categories—hot air rework stations, hot air balloon burners, kilns, pet dryers, industrial drying ovens, incubators, shrink-wrap guns, plastic welders, salamander heaters, and wood stove fans—before organizing everything by category to answer directly.
+Products That Heat and Move Air
+Personal Care
+Hair dryers, from handheld to salon hood and bonnet styles
+Hot air brushes and stylers, such as the Dyson Airwrap and Revlon One-Step
+Pet grooming dryers, including high-velocity and cage dryers
+Hand dryers, such as warm-air restroom models
+Body dryers, wall-mounted or floor-standing units for drying after a shower
+Home Heating and Comfort
+Fan heaters, including ceramic/PTC heaters and coil heaters
+Hot/cool fans, such as the Dyson Hot+Cool and bladeless heater-fans
+Forced-air furnaces, which run on gas, oil or electricity
+Heat pumps and mini-splits, running in heating mode
+Fan-assisted (storage) heaters and fan convectors
+Baseboard or toe-kick heaters with blowers
+Fireplace inserts and wood stove blowers
+Heat-powered stove fans, such as the Ecofan
+Kitchen Appliances
+Convection ovens, including countertop models
+Air fryers
+Hot-air popcorn poppers
+Food dehydrators
+Convection microwave ovens
+Coffee roasters that use fluid-bed or hot-air designs
+Laundry and Drying
+Tumble clothes dryers
+Drying cabinets and closets
+Boot and glove dryers with heated fans
+Portable garment dryers, the bag-style kind
+Vehicles
+Car heater and defroster systems, using a heater core and blower
+Diesel parking heaters, such as Webasto and Eberspächer
+RV and marine forced-air furnaces
+Tools and Industrial Equipment
+Heat guns, used for paint stripping and shrink-wrapping
+Hot-air rework and soldering stations
+Hot-air plastic welders, such as Leister roofing welders
+Construction heaters, including torpedo/salamander and propane forced-air types
+Unit heaters, hung from ceilings in garages and warehouses
+Heated air curtains over store and warehouse doorways
+Industrial drying ovens and paint-curing booths
+Grain dryers
+Kilns with forced convection
+Specialty and Other
+Egg incubators with circulation fans
+Lab incubators and forced-air ovens
+Hair and nail dryers for salons, including UV/fan hybrids
+Hot-air balloon burners, which heat air and drive it into the envelope
+3D printer enclosures with heaters, plus filament dryers
+Sauna heaters with fan circulation
+These products all work the same way: something produces heat (a resistance element, combustion, a heat pump or a heat exchanger), and a fan or blower moves the warm air to where it's needed.
+9:50 PM
